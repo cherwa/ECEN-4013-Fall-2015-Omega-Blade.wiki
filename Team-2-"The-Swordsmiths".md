@@ -1,6 +1,6 @@
 ![](https://cloud.githubusercontent.com/assets/14898448/10181866/0cdd8532-66e3-11e5-94e1-9a21d0b94307.jpg)
 
-## **The Story** ##
+##**The Story**##
 
 Earth's unbreakable strength. Wind's howling bite. Fire's engulfing rage. Water's fluid embrace.
 
@@ -13,4 +13,9 @@ For Ross, the γ-blade, sharp and fierce as his attitude.
 
 And together, their weapons can merge to form something stronger than any of them could achieve alone. The Ω-blade, the end-all. The heroes have long since separated, but they carry their weapons eternally, just in case some evil rises again..
 
+##**Functional Block Diagram**##
 ![](https://cloud.githubusercontent.com/assets/14898448/10181982/b5202eec-66e4-11e5-9cb3-3d35f7b71f99.jpg)
+
+##**Microcontroller Programming Flowcharts**##
+!(https://cloud.githubusercontent.com/assets/14898448/10182044/8305e45a-66e5-11e5-8084-b5e7cdbbfb70.PNG)
+!(https://cloud.githubusercontent.com/assets/14898448/10182048/8da94104-66e5-11e5-9223-59b5b79e78b9.PNG)
