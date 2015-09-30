@@ -1,6 +1,7 @@
 ![](https://cloud.githubusercontent.com/assets/14898448/10181866/0cdd8532-66e3-11e5-94e1-9a21d0b94307.jpg)
 
-###**Team Members**### (In image above from left to right)
+###**Team Members**###
+(In image above from left to right)
 Derrian Glynn - Mediator
 Brandon Hogue - Treasurer
 Blake Schlesinger - Project Manager
