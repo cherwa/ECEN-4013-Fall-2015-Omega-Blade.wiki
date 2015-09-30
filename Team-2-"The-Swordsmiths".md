@@ -2,12 +2,13 @@
 
 ###**Team Members**###
 (In image above from left to right)
-Derrian Glynn - Mediator
-Brandon Hogue - Treasurer
-Blake Schlesinger - Project Manager
-Ben Jespersen - Lead Engineer
-Christian Coffield - Proofreader/Editor
-Austin Allen - Functional Specialist
+
+1. Derrian Glynn - Mediator
+2. Brandon Hogue - Treasurer
+3. Blake Schlesinger - Project Manager
+4. Ben Jespersen - Lead Engineer
+5. Christian Coffield - Proofreader/Editor
+6. Austin Allen - Functional Specialist
 
 ##**The Story**##
 
