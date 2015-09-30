@@ -1,5 +1,3 @@
-![](https://cloud.githubusercontent.com/assets/14898448/10181959/594ddff6-66e4-11e5-9ca9-997e604e3956.jpg)
-
 ![](https://cloud.githubusercontent.com/assets/14898448/10181866/0cdd8532-66e3-11e5-94e1-9a21d0b94307.jpg)
 
 ## **The Story** ##
