@@ -29,10 +29,7 @@ And together, their weapons can merge to form something stronger than any of the
 ##**Project Description**##
 The project is part of a Mobile Active Gaming Environment (MAGE) focused around IR packet transmission using the MAGE IR Protocol (MIRP). The Omega-Blade is the ultimate weapon consisting of four individual blades that have unique attributes. The goal is to have each of the blades deliver either damage or stun IR packets or both. Some of the blades take damage while others are indestructible. The blades have stringent dimensional constraints and are capable of lasting 2 hours. Some swords are light while others are heavy, requiring varying force from the swordsman to release its power. The four swords physically unite so that their powers coalesce to form the Omega-Blade (superset of all four blades).
 
-##**Microcontroller Programming Flowcharts**##
-![](https://cloud.githubusercontent.com/assets/14898448/10182044/8305e45a-66e5-11e5-8084-b5e7cdbbfb70.PNG)
-![](https://cloud.githubusercontent.com/assets/14898448/10182045/86ea0470-66e5-11e5-9058-b95560235994.PNG)
-![](https://cloud.githubusercontent.com/assets/14898448/10182048/8da94104-66e5-11e5-9223-59b5b79e78b9.PNG)
+
 
 
 
