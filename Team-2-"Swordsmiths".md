@@ -24,7 +24,7 @@ For Ross, the γ-blade, sharp and fierce as his attitude.
 And together, their weapons can merge to form something stronger than any of them could achieve alone. The Ω-blade, the end-all. The heroes have long since separated, but they carry their weapons eternally, just in case some evil rises again..
 
 ##**Functional Block Diagram**##
-![](https://cloud.githubusercontent.com/assets/14898448/10181982/b5202eec-66e4-11e5-9cb3-3d35f7b71f99.jpg)
+![](https://cloud.githubusercontent.com/assets/14898448/10449300/45542c52-7158-11e5-956d-8766c803ae89.jpg)
 
 ##**Project Description**##
 The project is part of a Mobile Active Gaming Environment (MAGE) focused around IR packet transmission using the MAGE IR Protocol (MIRP). The Omega-Blade is the ultimate weapon consisting of four individual blades that have unique attributes. The goal is to have each of the blades deliver either damage or stun IR packets or both. Some of the blades take damage while others are indestructible. The blades have stringent dimensional constraints and are capable of lasting 2 hours. Some swords are light while others are heavy, requiring varying force from the swordsman to release its power. The four swords physically unite so that their powers coalesce to form the Omega-Blade (superset of all four blades).
