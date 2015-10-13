@@ -1,1 +1,1 @@
-# Welcome to Team 2 "Swordsmith" Wiki Page!
+### Welcome to Team 2 "Swordsmiths" Wiki Page!
